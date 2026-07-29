@@ -18,7 +18,7 @@ def Login(req):
             response = redirect('/admin/')
             response.set_cookie('user_email',email,max_age=3600)
             return response
-    return render(req,"admin/AdminLogin.html")
+    return render(req,"admin/adminLogin.html")
 def Profile(req):
     if not req.session.get('is_login'):
         return redirect('/admin/Login')    
